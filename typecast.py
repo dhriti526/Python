@@ -1,0 +1,5 @@
+a = input("please provide value of a")
+b = input("please provide value of b")
+a = int(a)
+b = int(b)
+print(a*a)

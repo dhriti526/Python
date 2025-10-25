@@ -1,0 +1,10 @@
+letter = '''Dear  |Name| ,
+you are selected!
+ |Date|'''
+
+a = input("provide name")
+b = input("provide date")
+letter = letter.replace("|Name|", a)
+letter = letter.replace("|Date|", b)
+print(letter)
+# print('''Dear ''', a,''',\nyou are selected!\n''', b,)
